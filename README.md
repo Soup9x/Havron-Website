@@ -8,7 +8,7 @@ Plain HTML and CSS: no build step, no framework, no JavaScript.
 | Path | What it is |
 |---|---|
 | `wrangler.jsonc` | Cloudflare config: serves `public/` as static assets, uses `404.html` for missing pages |
-| `public/index.html` | Home page: hero, services, why Havron, team, contact |
+| `public/index.html` | Home page: hero, services, why Havron, contact |
 | `public/404.html` | Not-found page |
 | `public/assets/css/site.css` | All styles. Brand colors and fonts are CSS variables at the top |
 | `public/assets/img/` | Logos (SVG), honeycomb pattern tile, social share image |
@@ -30,7 +30,7 @@ Every push to `main` redeploys the site.
 
 ## Editing
 
-- Text lives in `public/index.html`. Each section is marked with an `id` (`services`, `why`, `team`, `contact`).
+- Text lives in `public/index.html`. Each section is marked with an `id` (`services`, `why`, `contact`).
 - To add a page, create e.g. `public/services/index.html` (served at `/services/`) and add it to `sitemap.xml`.
 - Brand values (colors, fonts) are at the top of `public/assets/css/site.css`. Full specs are in the Havron Brand Guide.
 
