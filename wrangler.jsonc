@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers static site for havrontechnology.com
+  // The "name" must match the Worker/project name in the Cloudflare dashboard.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "havron-website",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
