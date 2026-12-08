@@ -1,7 +1,7 @@
 # Havron Technology website
 
 Static site for [havrontechnology.com](https://havrontechnology.com), hosted on Cloudflare Workers (static assets).
-Plain HTML and CSS: no build step, no framework, no JavaScript.
+Plain HTML and CSS: no build step, no framework. The only JavaScript is the small self-hosted pricing calculator (`public/assets/js/pricing.js`).
 
 ## Structure
 
@@ -36,6 +36,7 @@ Every push to `main` redeploys the site.
 
 ## Notes
 
-- The Content-Security-Policy in `public/_headers` blocks all scripts (`script-src 'none'`).
+- The Content-Security-Policy in `public/_headers` only allows scripts from the site itself (`script-src 'self'`), no inline or third-party scripts.
   If you add Cloudflare Web Analytics, a form handler or other scripts, update `script-src` and `connect-src` to allow them.
+- **Changing prices:** in `public/index.html`, pricing section, each plan's rate is the number inside `<span data-rate>` and the backup add-on is inside `<span data-addon>`. The calculator reads them from the page, so nothing else needs editing (also update the backup price in the fine print below the plans).
 - Preview locally: `npx wrangler dev`, or `python3 -m http.server 8080` inside `public/`, then open http://localhost:8080.
