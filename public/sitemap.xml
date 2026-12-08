@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://havrontechnology.com/</loc></url>
+  <url><loc>https://havrontechnology.com/services/</loc></url>
+  <url><loc>https://havrontechnology.com/services/managed-it/</loc></url>
+  <url><loc>https://havrontechnology.com/services/cybersecurity/</loc></url>
+  <url><loc>https://havrontechnology.com/services/backup-recovery/</loc></url>
+  <url><loc>https://havrontechnology.com/services/networks-firewalls/</loc></url>
+  <url><loc>https://havrontechnology.com/services/servers-infrastructure/</loc></url>
+  <url><loc>https://havrontechnology.com/services/microsoft-365-cloud/</loc></url>
+  <url><loc>https://havrontechnology.com/pricing/</loc></url>
+  <url><loc>https://havrontechnology.com/about/</loc></url>
+  <url><loc>https://havrontechnology.com/contact/</loc></url>
 </urlset>

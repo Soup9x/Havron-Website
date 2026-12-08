@@ -12,15 +12,15 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Havron Technology | Managed IT &amp; Cybersecurity">
-  <meta property="og:description" content="Managed IT, cybersecurity, backups, networks and Microsoft 365 for West Michigan businesses.">
+  <meta property="og:site_name" content="Havron Technology">
+  <meta property="og:title" content="Havron Technology | Managed IT &amp; Cybersecurity in West Michigan">
+  <meta property="og:description" content="Havron Technology is a managed service provider in the Muskegon area offering managed IT, cybersecurity, backups, networks, firewalls, servers and Microsoft 365 for West Michigan businesses.">
   <meta property="og:url" content="https://havrontechnology.com/">
   <meta property="og:image" content="https://havrontechnology.com/assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/oxanium-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-08b">
-  <script src="/assets/js/pricing.js?v=2026-12-08" defer></script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-08c">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Havron Technology, LLC","url":"https://havrontechnology.com/","logo":"https://havrontechnology.com/android-chrome-512x512.png","image":"https://havrontechnology.com/assets/img/og-image.png","description":"Managed IT and cybersecurity for West Michigan businesses.","areaServed":"West Michigan","address":{"@type":"PostalAddress","addressLocality":"North Muskegon","addressRegion":"MI","addressCountry":"US"}}
   </script>
@@ -32,10 +32,11 @@
       <a class="brand" href="/" aria-label="Havron Technology home"><img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="226" height="40"></a>
       <nav aria-label="Main">
         <ul class="nav-links">
-          <li class="nav-hide-sm"><a href="#services">Services</a></li>
-          <li class="nav-hide-sm"><a href="#why">Why Havron</a></li>
-          <li class="nav-hide-sm"><a href="#pricing">Pricing</a></li>
-          <li><a class="btn btn-primary" href="#contact">Get in touch</a></li>
+          <li><a href="/services/">Services</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/about/">About</a></li>
+          <li class="nav-cta"><a class="btn btn-primary" href="/contact/">Get in touch</a></li>
+          <li class="nav-contact-sm"><a href="/contact/">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -49,8 +50,8 @@
         <h1 id="hero-title">IT that keeps your business <em>running.</em></h1>
         <p class="lead">Havron Technology is a managed service provider for West Michigan businesses. We handle your devices, networks, servers, backups and security so you can get on with your work.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">Talk to us</a>
-          <a class="btn btn-ghost" href="#services">See our services</a>
+          <a class="btn btn-primary" href="/contact/">Talk to us</a>
+          <a class="btn btn-ghost" href="/services/">See our services</a>
         </div>
       </div>
     </section>
@@ -63,35 +64,41 @@
           <p>One partner for support, security and infrastructure, so nothing falls between vendors.</p>
         </div>
         <div class="grid">
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="22" width="24" height="16" rx="2"/><path d="M28 44h8M32 38v6"/></g></svg>
-          <h3>Managed IT &amp; Help Desk</h3>
-          <p>Day-to-day support for your people and devices, with remote monitoring and updates handled before they turn into downtime.</p>
+          <h3><a href="/services/managed-it/">Managed IT &amp; Help Desk</a></h3>
+          <p>Day-to-day support for your people and devices, with monitoring and updates handled before they turn into downtime.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M32 20l11 4v7c0 7-5 12-11 14c-6-2-11-7-11-14v-7z"/><path d="M27 32l4 4l6-7"/></g></svg>
-          <h3>Cybersecurity</h3>
+          <h3><a href="/services/cybersecurity/">Cybersecurity</a></h3>
           <p>Antivirus and endpoint protection, patching, and security hardening for your devices, accounts and network.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="24" rx="10" ry="4"/><path d="M22 24v14c0 2.2 4.5 4 10 4s10-1.8 10-4V24"/><path d="M22 31c0 2.2 4.5 4 10 4s10-1.8 10-4"/></g></svg>
-          <h3>Backup &amp; Recovery</h3>
+          <h3><a href="/services/backup-recovery/">Backup &amp; Recovery</a></h3>
           <p>Backups of your servers, workstations and Microsoft 365 data, tested so you can actually restore when it counts.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="22" r="3.5"/><circle cx="22" cy="40" r="3.5"/><circle cx="42" cy="40" r="3.5"/><path d="M30 25l-6 12M34 25l6 12M25.5 40h13"/></g></svg>
-          <h3>Networks &amp; Firewalls</h3>
+          <h3><a href="/services/networks-firewalls/">Networks &amp; Firewalls</a></h3>
           <p>Firewall setup and management, Wi-Fi, switching and VPNs, designed and maintained by a dedicated network engineer.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="21" y="20" width="22" height="9" rx="2"/><rect x="21" y="34" width="22" height="9" rx="2"/><path d="M26 24.5h.01M26 38.5h.01"/></g></svg>
-          <h3>Servers &amp; Infrastructure</h3>
+          <h3><a href="/services/servers-infrastructure/">Servers &amp; Infrastructure</a></h3>
           <p>Planning, deployment and care of on-site servers and virtualization, from a single file server to a full rack.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
-        <article class="card">
+        <article class="card card-link">
           <svg class="hexicon" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L54 19V45L32 58L10 45V19Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><g fill="none" stroke="#16181D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M25 41h15a7 7 0 0 0 0-14a9 9 0 0 0-17 2a6 6 0 0 0 2 12z"/></g></svg>
-          <h3>Microsoft 365 &amp; Cloud</h3>
+          <h3><a href="/services/microsoft-365-cloud/">Microsoft 365 &amp; Cloud</a></h3>
           <p>Email, Teams, SharePoint and OneDrive set up properly, secured, and managed, including moves from older systems.</p>
+          <span class="more" aria-hidden="true">Learn more</span>
         </article>
         </div>
       </div>
@@ -122,152 +129,19 @@
           <p>Help desk, networks, servers and cloud from one partner who knows your whole setup.</p>
         </div>
         </div>
+        <p class="section-more"><a class="btn btn-ghost" href="/about/">More about us</a></p>
       </div>
     </section>
 
-    <section id="pricing" class="section pricing" aria-labelledby="pricing-title">
+    <section id="pricing" class="section" aria-labelledby="pricing-title">
       <div class="container">
-        <!-- PRICES: each plan's rate is the number inside data-rate, and the
-             backup add-on is the number inside data-addon. Change them there;
-             the calculator reads them from the page. -->
-        <div class="pricing-top">
-          <div class="section-head">
+        <div class="teaser">
+          <div>
             <span class="eyebrow">Plans &amp; pricing</span>
             <h2 id="pricing-title">Simple pricing, per computer.</h2>
-            <p>Pick the level of care you want. Every plan is a flat monthly rate for each computer we look after.</p>
+            <p>Four plans, each a flat monthly rate for every computer we look after. Use the calculator to estimate your monthly cost.</p>
           </div>
-          <div class="calc" data-calc hidden>
-            <div class="calc-row">
-              <label for="device-count" class="calc-label">How many computers?</label>
-              <div class="calc-number">
-                <input id="device-count" type="number" inputmode="numeric" min="1" max="999" step="1" value="10" aria-describedby="device-count-hint">
-                <span aria-hidden="true">computers</span>
-              </div>
-            </div>
-            <input id="device-range" class="calc-range" type="range" min="1" max="200" step="1" value="10" aria-label="Number of computers (slider)">
-            <div class="calc-scale" aria-hidden="true"><span>1</span><span>200+</span></div>
-            <div class="calc-picks" role="group" aria-label="Quick picks">
-              <span class="calc-picks-label">Quick picks</span>
-              <button type="button" data-pick="5">5</button>
-              <button type="button" data-pick="10">10</button>
-              <button type="button" data-pick="25">25</button>
-              <button type="button" data-pick="50">50</button>
-            </div>
-            <p id="device-count-hint" class="calc-hint">Monthly estimates below update as you change the count.</p>
-          </div>
-        </div>
-
-        <div class="plans">
-          <article class="plan" data-plan="Cyber Protect">
-            <p class="plan-kicker">Security only</p>
-            <h3>Cyber Protect</h3>
-            <p class="plan-desc">Advanced, around-the-clock threat protection for every computer.</p>
-            <p class="plan-rate"><span class="plan-amt">$<span data-rate>15</span></span> per computer / month</p>
-            <ul class="ticks">
-              <li>SentinelOne advanced antivirus</li>
-              <li>24/7 Managed Detection and Response (MDR)</li>
-              <li>Security Information and Event Management (SIEM)</li>
-              <li>Ransomware and malware protection</li>
-              <li>Automated threat detection and remediation</li>
-              <li>Proactive security monitoring</li>
-            </ul>
-            <p class="plan-note">Hands-on support, incident response and remediation billed at $75/hour.</p>
-            <div class="plan-foot">
-              <p class="plan-est" data-est hidden><span class="plan-est-label">Estimate for <span data-count>10 computers</span></span><span class="plan-est-row"><strong data-total>$150</strong> / month</span></p>
-              <a class="btn btn-outline" data-quote href="mailto:support@havrontechnology.com?subject=Quote%20request%3A%20Cyber%20Protect">Email for a quote</a>
-            </div>
-          </article>
-
-          <article class="plan" data-plan="Data Protect">
-            <p class="plan-kicker">Backup only</p>
-            <h3>Data Protect</h3>
-            <p class="plan-desc">Automatic, encrypted daily backups so your files can always be recovered.</p>
-            <p class="plan-rate"><span class="plan-amt">$<span data-rate>15</span></span> per computer / month</p>
-            <ul class="ticks">
-              <li>Up to 1&nbsp;TB of backup storage per computer</li>
-              <li>Automated daily backups</li>
-              <li>Encrypted backup storage</li>
-              <li>Backup monitoring and failure notifications</li>
-            </ul>
-            <p class="plan-note">Data restoration and recovery labor billed at $75/hour.</p>
-            <div class="plan-foot">
-              <p class="plan-est" data-est hidden><span class="plan-est-label">Estimate for <span data-count>10 computers</span></span><span class="plan-est-row"><strong data-total>$150</strong> / month</span></p>
-              <a class="btn btn-outline" data-quote href="mailto:support@havrontechnology.com?subject=Quote%20request%3A%20Data%20Protect">Email for a quote</a>
-            </div>
-          </article>
-
-          <article class="plan" data-plan="Managed Essentials">
-            <p class="plan-kicker">Security + management</p>
-            <h3>Managed Essentials</h3>
-            <p class="plan-desc">Protection plus proactive patching and maintenance, with hands-on help billed only when you need it.</p>
-            <p class="plan-rate"><span class="plan-amt">$<span data-rate>45</span></span> per computer / month</p>
-            <ul class="ticks">
-              <li><strong>Everything in Cyber Protect</strong></li>
-              <li>Remote monitoring and management (RMM)</li>
-              <li>Windows patch management</li>
-              <li>Third-party software patch management</li>
-              <li>Automated preventative maintenance</li>
-              <li>Computer health and performance monitoring</li>
-              <li>Proactive system alerts</li>
-            </ul>
-            <p class="plan-note">All hands-on remote and on-site labor billed at $75/hour.</p>
-            <div class="plan-foot">
-              <label class="addon"><input type="checkbox" data-addon-toggle> <span>Add backups <span class="addon-price">+$<span data-addon>15</span> per computer</span></span></label>
-              <p class="plan-est" data-est hidden><span class="plan-est-label">Estimate for <span data-count>10 computers</span></span><span class="plan-est-row"><strong data-total>$450</strong> / month</span></p>
-              <a class="btn btn-outline" data-quote href="mailto:support@havrontechnology.com?subject=Quote%20request%3A%20Managed%20Essentials">Email for a quote</a>
-            </div>
-          </article>
-
-          <article class="plan plan-featured" data-plan="Managed Complete">
-            <p class="plan-kicker">Predictable monthly bill</p>
-            <h3>Managed Complete</h3>
-            <p class="plan-desc">Your IT handled for one flat rate, with unlimited remote support during business hours.</p>
-            <p class="plan-rate"><span class="plan-amt">$<span data-rate>65</span></span> per computer / month</p>
-            <ul class="ticks">
-              <li><strong>Everything in Managed Essentials</strong></li>
-              <li>Unlimited remote support during normal business hours</li>
-              <li>Virus and malware response</li>
-              <li>Security threat remediation</li>
-              <li>Remote troubleshooting and repairs</li>
-              <li>Priority technical support</li>
-            </ul>
-            <p class="plan-note">Remote labor for covered services is included. On-site labor billed at $75/hour.</p>
-            <div class="plan-foot">
-              <label class="addon"><input type="checkbox" data-addon-toggle> <span>Add backups <span class="addon-price">+$<span data-addon>15</span> per computer</span></span></label>
-              <p class="plan-est" data-est hidden><span class="plan-est-label">Estimate for <span data-count>10 computers</span></span><span class="plan-est-row"><strong data-total>$650</strong> / month</span></p>
-              <a class="btn btn-primary" data-quote href="mailto:support@havrontechnology.com?subject=Quote%20request%3A%20Managed%20Complete">Email for a quote</a>
-            </div>
-          </article>
-        </div>
-
-        <p class="pricing-fine">Prices are per computer, per month. Backups can be added to Managed Essentials or Managed Complete for $15 per computer per month; data restoration labor is billed separately. Estimates are for planning only. Your final quote follows a free consultation.</p>
-
-        <div class="extras">
-          <div class="extras-list">
-            <h3>Other services</h3>
-            <p>Billed at our standard $75/hour rate, or quoted up front for larger projects.</p>
-            <ul class="hexlist">
-              <li>Network design and installation</li>
-              <li>Firewall management and configuration</li>
-              <li>Business Wi-Fi</li>
-              <li>Network and fiber-optic cabling</li>
-              <li>Security camera systems</li>
-              <li>Business phone systems and VoIP</li>
-              <li>Microsoft 365</li>
-              <li>Google Workspace</li>
-              <li>Computer and hardware sales</li>
-              <li>Conference room technology</li>
-              <li>IT consulting</li>
-              <li>FTC and HIPAA compliance assistance</li>
-              <li>Virtual IT Director services</li>
-            </ul>
-          </div>
-          <div class="extras-cta">
-            <span class="eyebrow">No cost, no obligation</span>
-            <h3>Start with a free IT and cybersecurity consultation.</h3>
-            <p>We'll look at what you're running today, point out the risks, and recommend the plan that fits. Not sure which plan is right? That's what this is for.</p>
-            <a class="btn btn-primary" href="mailto:support@havrontechnology.com?subject=Free%20IT%20consultation">Book a free consultation</a>
-          </div>
+          <a class="btn btn-primary" href="/pricing/">See plans &amp; pricing</a>
         </div>
       </div>
     </section>
@@ -289,10 +163,38 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-row">
-      <img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="181" height="32">
-      <p>Serving Muskegon and West Michigan</p>
-      <p>&copy; 2026 Havron Technology, LLC</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="181" height="32">
+          <p>Managed IT and cybersecurity for businesses in Muskegon and West Michigan.</p>
+          <a class="btn btn-primary" href="mailto:support@havrontechnology.com?subject=IT%20services%20inquiry">Email us</a>
+        </div>
+        <nav class="footer-col" aria-label="Services">
+          <h2>Services</h2>
+          <ul>
+            <li><a href="/services/managed-it/">Managed IT &amp; Help Desk</a></li>
+            <li><a href="/services/cybersecurity/">Cybersecurity</a></li>
+            <li><a href="/services/backup-recovery/">Backup &amp; Recovery</a></li>
+            <li><a href="/services/networks-firewalls/">Networks &amp; Firewalls</a></li>
+            <li><a href="/services/servers-infrastructure/">Servers &amp; Infrastructure</a></li>
+            <li><a href="/services/microsoft-365-cloud/">Microsoft 365 &amp; Cloud</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Company">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/services/">All services</a></li>
+            <li><a href="/pricing/">Plans &amp; pricing</a></li>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-row">
+        <p>Serving Muskegon and West Michigan</p>
+        <p>&copy; 2026 Havron Technology, LLC</p>
+      </div>
     </div>
   </footer>
 </body>
