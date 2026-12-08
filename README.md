@@ -40,3 +40,6 @@ Every push to `main` redeploys the site.
   If you add Cloudflare Web Analytics, a form handler or other scripts, update `script-src` and `connect-src` to allow them.
 - **Changing prices:** in `public/index.html`, pricing section, each plan's rate is the number inside `<span data-rate>` and the backup add-on is inside `<span data-addon>`. The calculator reads them from the page, so nothing else needs editing (also update the backup price in the fine print below the plans).
 - Preview locally: `npx wrangler dev`, or `python3 -m http.server 8080` inside `public/`, then open http://localhost:8080.
+
+## Cache busting
+CSS and JS are cached by browsers for a day. When you change `site.css` or `pricing.js`, bump the `?v=` date on their `<link>`/`<script>` tags in `index.html` (and the CSS link in `404.html`) so visitors get the new file right away.
