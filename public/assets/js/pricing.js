@@ -51,10 +51,6 @@
   number.addEventListener("change", function () { set(number.value); });
   range.addEventListener("input", function () { set(range.value, range); });
 
-  Array.prototype.forEach.call(calc.querySelectorAll("[data-pick]"), function (btn) {
-    btn.addEventListener("click", function () { set(btn.getAttribute("data-pick")); });
-  });
-
   plans.forEach(function (plan) {
     var toggle = plan.querySelector("[data-addon-toggle]");
     if (toggle) toggle.addEventListener("change", function () { render(clamp(number.value)); });

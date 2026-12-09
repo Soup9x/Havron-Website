@@ -12,7 +12,7 @@ Plain HTML and CSS: no build step, no framework. The only JavaScript is the smal
 | `public/services/index.html` | Services overview |
 | `public/services/<service>/index.html` | One page per service (managed-it, cybersecurity, backup-recovery, networks-firewalls, servers-infrastructure, microsoft-365-cloud) |
 | `public/pricing/index.html` | Plans and the pricing calculator |
-| `public/about/index.html`, `public/contact/index.html` | About and contact pages |
+| `public/about/index.html`, `public/faq/index.html`, `public/contact/index.html` | About, FAQ and contact pages. The "Technology we work with" strip is on the home and About pages |
 | `public/404.html` | Not-found page |
 | `public/assets/css/site.css` | All styles. Brand colors and fonts are CSS variables at the top |
 | `public/assets/img/` | Logos (SVG), honeycomb pattern tile, social share image |
