@@ -133,8 +133,6 @@ section { scroll-margin-top: 92px; }
 .step::before { content: "0" counter(step); font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.18em; color: #A9410E; }
 .step h3 { font-size: 21px; }
 .step p { color: var(--text-2); font-size: 16px; }
-.extras-cta a:not(.btn) { color: var(--orange); }
-.extras-cta a:not(.btn):hover { color: var(--white); }
 
 /* Why */
 .why { background: var(--charcoal); color: var(--white); }
@@ -149,8 +147,10 @@ section { scroll-margin-top: 92px; }
 /* Contact */
 .contact { background: var(--charcoal) url("../img/honeycomb-tile.svg") repeat; background-size: 28px 48px; color: var(--white); }
 .contact-box { background: var(--charcoal); border: 1px solid var(--line); border-radius: 20px; padding: clamp(28px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; }
-.contact-box h2 { font-size: clamp(28px, 4vw, 40px); max-width: 18ch; }
+.contact-box h2 { font-size: clamp(28px, 4vw, 40px); max-width: 22ch; }
 .contact-box p { color: var(--text-on-dark-2); margin-top: 12px; max-width: 48ch; }
+.contact-box p a { color: var(--orange); }
+.contact-box p a:hover { color: var(--white); }
 .contact-actions { display: flex; flex-direction: column; gap: 12px; min-width: min(100%, 300px); }
 
 /* Pricing */
@@ -206,19 +206,13 @@ section { scroll-margin-top: 92px; }
 
 .pricing-fine { margin-top: 22px; font-size: 14px; color: var(--text-2); max-width: 90ch; }
 
-.extras { margin-top: 48px; display: grid; gap: 20px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+.extras { margin-top: 48px; }
 .extras-list { background: var(--white); border: 1px solid #E2E2DE; border-radius: var(--radius); padding: 30px; }
-.extras-list h3, .extras-cta h3 { font-size: 24px; }
+.extras-list h3 { font-size: 24px; }
 .extras-list > p { margin-top: 8px; color: var(--text-2); font-size: 15px; }
 .hexlist { list-style: none; margin: 18px 0 0; padding: 0; columns: 2 220px; column-gap: 28px; font-size: 15px; }
 .hexlist li { position: relative; padding-left: 20px; margin-bottom: 8px; break-inside: avoid; }
 .hexlist li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 9px; height: 11px; background: var(--orange-deep); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
-.extras-cta { background: var(--charcoal) url("../img/honeycomb-tile.svg") repeat; background-size: 28px 48px; color: var(--white); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; position: relative; overflow: hidden; }
-.extras-cta::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,24,29,.96) 30%, rgba(22,24,29,.75) 100%); }
-.extras-cta > * { position: relative; }
-.extras-cta .eyebrow { margin-bottom: 0; }
-.extras-cta p { color: var(--text-on-dark-2); }
-.extras-cta .btn { margin-top: auto; }
 
 /* Footer */
 .site-footer { background: #0F1014; color: var(--text-on-dark-2); padding: 56px 0 32px; font-size: 14px; }
@@ -250,13 +244,13 @@ section { scroll-margin-top: 92px; }
 }
 @media (max-width: 900px) {
   .hero::before { --scrim-w: 70%; }
-  .pricing-top, .extras, .split { grid-template-columns: minmax(0, 1fr); }
+  .pricing-top, .split { grid-template-columns: minmax(0, 1fr); }
   .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 420px) {
   .calc { padding: 20px 16px; }
-  .plan, .extras-list, .extras-cta, .panel, .price-note, .step { padding: 24px 18px; }
+  .plan, .extras-list, .panel, .price-note, .step { padding: 24px 18px; }
   .nav-links .nav-cta { display: none; }
   .nav-contact-sm { display: list-item; margin-left: auto; }
   .nav-links a { padding: 0 6px; font-size: 14.5px; }
