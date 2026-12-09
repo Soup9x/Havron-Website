@@ -105,6 +105,11 @@ section { scroll-margin-top: 92px; }
 .card .more { margin-top: auto; padding-top: 4px; font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.03em; color: #A9410E; }
 .card .more::after { content: " \2192"; }
 .card-link:hover .more { color: var(--charcoal); }
+.card-wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 22px; border-left: 4px solid var(--orange-deep); }
+.card-wide > div { display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card-wide .hexicon { flex: none; }
+.card-wide .more { margin-top: 0; padding-top: 0; white-space: nowrap; }
+@media (max-width: 720px) { .card-wide { flex-direction: column; align-items: flex-start; } }
 
 /* Inner page building blocks */
 .section-tight { padding-top: 0; }
