@@ -6,7 +6,6 @@
   if (!calc) return;
 
   var MAX = 999;
-  var EMAIL = "support@havrontechnology.com";
   var number = document.getElementById("device-count");
   var range = document.getElementById("device-range");
   var plans = Array.prototype.slice.call(document.querySelectorAll("[data-plan]"));
@@ -32,8 +31,8 @@
       plan.querySelector("[data-count]").textContent = label;
       plan.querySelector("[data-total]").textContent = fmt.format(rate * count);
 
-      var subject = "Quote request: " + name + ", " + label;
-      plan.querySelector("[data-quote]").href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject);
+      var params = new URLSearchParams({ reason: "quote", plan: name, computers: String(count) });
+      plan.querySelector("[data-quote]").href = "/contact/?" + params.toString() + "#contact-form";
     });
   }
 

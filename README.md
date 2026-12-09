@@ -1,18 +1,20 @@
 # Havron Technology website
 
 Static site for [havrontechnology.com](https://havrontechnology.com), hosted on Cloudflare Workers (static assets).
-Plain HTML and CSS: no build step, no framework. The only JavaScript is the small self-hosted pricing calculator (`public/assets/js/pricing.js`).
+Plain HTML and CSS: no build step, no framework. The only browser JavaScript is the small self-hosted pricing calculator (`public/assets/js/pricing.js`) and contact form helper (`public/assets/js/contact.js`). A small Worker (`src/worker.js`) handles the contact form.
 
 ## Structure
 
 | Path | What it is |
 |---|---|
-| `wrangler.jsonc` | Cloudflare config: serves `public/` as static assets, uses `404.html` for missing pages |
+| `wrangler.jsonc` | Cloudflare config: serves `public/` as static assets, uses `404.html` for missing pages, runs the Worker for `/api/*` |
+| `src/worker.js` | Contact form handler: `POST /api/contact` emails the message to `CONTACT_TO` |
+| `public/contact/thanks/`, `public/contact/error/` | Pages shown after the form is sent, or if sending fails (with an email fallback) |
 | `public/index.html` | Home page: hero, services strip, why Havron teaser, pricing and contact calls to action |
 | `public/services/index.html` | Services overview |
 | `public/services/<service>/index.html` | One page per service (managed-it, cybersecurity, backup-recovery, networks-firewalls, servers-infrastructure, microsoft-365-cloud) |
 | `public/pricing/index.html` | Plans and the pricing calculator |
-| `public/about/index.html`, `public/faq/index.html`, `public/contact/index.html` | About, FAQ and contact pages. The "Technology we work with" strip is on the home and About pages |
+| `public/about/index.html`, `public/faq/index.html`, `public/contact/index.html` | About, FAQ and contact pages. |
 | `public/404.html` | Not-found page |
 | `public/assets/css/site.css` | All styles. Brand colors and fonts are CSS variables at the top |
 | `public/assets/img/` | Logos (SVG), honeycomb pattern tile, social share image |
@@ -21,7 +23,7 @@ Plain HTML and CSS: no build step, no framework. The only JavaScript is the smal
 | `public/_headers` | Security headers (HSTS, CSP, etc.) and caching |
 | `public/robots.txt`, `public/sitemap.xml` | Search engine files |
 
-Only `public/` is published. This README and `wrangler.jsonc` are not.
+Only `public/` is published as files. This README, `wrangler.jsonc` and `src/` are not.
 
 ## Deploy on Cloudflare (Workers)
 
@@ -49,3 +51,14 @@ Every push to `main` redeploys the site.
 
 ## Cache busting
 CSS and JS are cached by browsers for a day. When you change `site.css` or `pricing.js`, bump the `?v=` date on their `<link>`/`<script>` tags in every page (and the CSS link in `404.html`) so visitors get the new file right away.
+
+## Contact form
+
+The form on `/contact/` posts to `/api/contact`, handled by `src/worker.js`. It emails the message to `CONTACT_TO` (in `wrangler.jsonc`, not shown on the site) from `CONTACT_FROM`, with the visitor's address as Reply-To, using the Cloudflare Email Service `send_email` binding. Spam protection: hidden honeypot field, same-origin check, server-side validation, a link limit and a 5-per-minute per-IP rate limit.
+
+One-time setup in Cloudflare (until it's done, the form shows the error page with an "Email us instead" button):
+1. **Compute > Email Service > Email Sending > Onboard Domain**, pick `havrontechnology.com`. This adds records on `cf-bounce.havrontechnology.com` only; it does not touch the root MX records (Microsoft 365). It adds a `_dmarc` record with `p=reject` only if none exists.
+2. If Cloudflare says the plan only sends to verified addresses, add `support@havrontechnology.com` as a verified destination address and click the link in the verification email.
+3. Send a test message from the live form.
+
+Preview locally with `npx wrangler dev`: sent emails are written to files under `.wrangler/tmp/email/` instead of being delivered.

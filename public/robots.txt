@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /contact/thanks/
+Disallow: /contact/error/
 
 Sitemap: https://havrontechnology.com/sitemap.xml

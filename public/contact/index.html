@@ -20,7 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/oxanium-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-09a">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-09b">
+  <script src="/assets/js/contact.js?v=2026-12-09" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -47,28 +48,75 @@
         <h1 id="page-title">Let's talk about your IT.</h1>
         <p class="lead">Tell us what you're running today and where it hurts. We'll come back with a plan, not a sales pitch.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:support@havrontechnology.com?subject=Free%20IT%20assessment">Get a free IT assessment</a>
-          <a class="btn btn-ghost" href="mailto:support@havrontechnology.com?subject=IT%20services%20inquiry">Email us</a>
+          <a class="btn btn-primary" href="#contact-form">Send us a message</a>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="next-title">
+    <section class="section" aria-labelledby="form-title">
       <div class="container split">
-        <div class="prose">
-          <h2 id="next-title">What happens next</h2>
-          <p>Send us a short note about your business and what you need. We'll reply to set up a free IT and cybersecurity assessment, look at what you run today, and recommend the plan or project that fits.</p>
-          <p>There's no cost and no obligation. If we're not the right fit, we'll tell you.</p>
+        <div class="form-card">
+          <h2 id="form-title">Send us a message</h2>
+          <p class="form-intro">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. We usually reply within one business day.</p>
+          <form id="contact-form" class="contact-form" method="post" action="/api/contact">
+            <div class="field">
+              <label for="cf-reason">What can we help with? <span class="req" aria-hidden="true">*</span></label>
+              <select id="cf-reason" name="reason" required>
+                <option value="assessment">Free IT assessment</option>
+                <option value="quote">Quote for a plan or project</option>
+                <option value="consultation">Consultation or question</option>
+                <option value="support">Support for an existing client</option>
+                <option value="other" selected>Something else</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="cf-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+              </div>
+              <div class="field">
+                <label for="cf-company">Company</label>
+                <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="150">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              </div>
+              <div class="field">
+                <label for="cf-phone">Phone <span class="optional">(optional)</span></label>
+                <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-message">How can we help? <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="cf-message" name="message" rows="7" minlength="10" maxlength="5000" required></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="cf-website">Leave this field empty</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-note">We only use your details to reply to you.</p>
+          </form>
         </div>
-        <aside class="panel" aria-labelledby="include-title">
-          <h2 id="include-title" class="h3">Helpful to include</h2>
-          <ul class="ticks">
-            <li>Your business name and what you do</li>
-            <li>Roughly how many computers and people you have</li>
-            <li>What's bothering you about your IT today</li>
-            <li>Any deadlines, like an office move or a renewal</li>
-          </ul>
-        </aside>
+        <div class="contact-side">
+          <div class="prose">
+            <h2 id="next-title">What happens next</h2>
+            <p>Send us a short note about your business and what you need. We'll reply to set up a free IT and cybersecurity assessment, look at what you run today, and recommend the plan or project that fits.</p>
+            <p>There's no cost and no obligation. If we're not the right fit, we'll tell you.</p>
+          </div>
+          <aside class="panel" aria-labelledby="include-title">
+            <h2 id="include-title" class="h3">Helpful to include</h2>
+            <ul class="ticks">
+              <li>Your business name and what you do</li>
+              <li>Roughly how many computers and people you have</li>
+              <li>What's bothering you about your IT today</li>
+              <li>Any deadlines, like an office move or a renewal</li>
+            </ul>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -92,7 +140,7 @@
         <div class="footer-brand">
           <img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="181" height="32">
           <p>Managed IT and cybersecurity for businesses in Muskegon and West Michigan.</p>
-          <a class="btn btn-primary" href="mailto:support@havrontechnology.com?subject=IT%20services%20inquiry">Email us</a>
+          <a class="btn btn-primary" href="/contact/#contact-form">Contact us</a>
         </div>
         <nav class="footer-col" aria-label="Services">
           <h2>Services</h2>
