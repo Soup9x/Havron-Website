@@ -315,3 +315,26 @@ section { scroll-margin-top: 92px; }
 .contact-side { display: flex; flex-direction: column; gap: 32px; }
 @media (max-width: 720px) { .field-row { grid-template-columns: 1fr; } }
 #contact-form { scroll-margin-top: 190px; }
+
+/* Draft 2026-12-19: privacy policy, industries, firewall and server plans, footer contact */
+.policy h3 { font-size: 22px; margin: 36px 0 10px; }
+.policy p { max-width: 70ch; }
+.policy h3 + p { margin-top: 0; }
+.policy-date { font-size: 15px !important; }
+.policy strong { font-weight: 600; color: var(--text); }
+.tiles-wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.tile .ticks { margin-top: 6px; }
+.tile-photo { width: 100%; height: auto; border-radius: 10px; margin-bottom: 6px; }
+.tile[id], .plan-group[id] { scroll-margin-top: 110px; }
+.plans-2 { max-width: 860px; }
+.plan-group + .plan-group { margin-top: 48px; }
+.rate-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); font-size: 15px; }
+.rate-list li { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid #E2E2DE; }
+.rate-list strong { font-family: var(--display); font-weight: 700; font-size: 19px; white-space: nowrap; }
+.extras-list + .extras-list { margin-top: 20px; }
+.extras-list .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.footer-contact { line-height: 1.9; }
+.footer-contact a { text-decoration: none; }
+.panel p a, .form-note a, .pricing-fine a { color: inherit; }
+@media (max-width: 420px) { .nav-links a { padding: 0 3px; font-size: 13.5px; } }
+@media (max-width: 380px) { .nav-links a { font-size: 13px; } }

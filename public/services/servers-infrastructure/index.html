@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/oxanium-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-09d">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-19a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +30,7 @@
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="/services/" aria-current="page">Services</a></li>
+          <li><a href="/industries/">Industries</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/about/">About</a></li>
           <li><a href="/faq/">FAQ</a></li>
@@ -58,8 +59,8 @@
           <p>When hardware gets old, we help you decide what to replace, what to virtualize, and what makes more sense in the cloud.</p>
           <div class="price-note">
             <h3>How it's priced</h3>
-            <p>Server and infrastructure work is billed at our standard hourly rate, or quoted up front for larger projects. We'll look at what you run today during your free assessment.</p>
-            <a class="btn btn-outline" href="/pricing/">See plans &amp; pricing</a>
+            <p>Ongoing server management is a <strong>flat monthly rate per server</strong>, from $99. New servers, upgrades and migrations are billed at our standard hourly rate, or quoted up front for larger projects. We'll look at what you run today during your free assessment.</p>
+            <a class="btn btn-outline" href="#server-plans">See server plans</a>
           </div>
         </div>
         <aside class="panel" aria-labelledby="included-title">
@@ -74,6 +75,58 @@
               <li>Advice on what belongs on-site and what belongs in the cloud</li>
           </ul>
         </aside>
+      </div>
+    </section>
+
+    <section class="section section-tight pricing" aria-labelledby="server-plans-title">
+      <div class="container">
+        <div class="plan-group" id="server-plans">
+          <div class="section-head">
+            <span class="eyebrow">Managed server plans</span>
+            <h2 id="server-plans-title">Your servers, looked after every month.</h2>
+            <p>Servers are priced separately from our per-computer plans, because they need more care. Pick monitoring and patching, or hand us the whole thing.</p>
+          </div>
+          <!-- PRICES: change the dollar amounts here and in the "Firewalls and servers" box on /pricing/. -->
+          <div class="plans plans-2">
+            <article class="plan">
+              <p class="plan-kicker">Monitoring + patching</p>
+              <h3>Server Essentials</h3>
+              <p class="plan-desc">We monitor, patch and protect the server. Hands-on help is billed only when you need it.</p>
+              <p class="plan-rate"><span class="plan-amt">$99</span> per server / month</p>
+              <ul class="ticks">
+                <li>24/7 automated monitoring</li>
+                <li>Operating system patching</li>
+                <li>Hardware health monitoring</li>
+                <li>Disk and resource monitoring</li>
+                <li>Managed antivirus and 24/7 detection and response (MDR)</li>
+                <li>Proactive maintenance</li>
+              </ul>
+              <p class="plan-note">Support and remediation labor billed at $75/hour.</p>
+              <div class="plan-foot">
+                <a class="btn btn-outline" href="/contact/?reason=quote&amp;plan=Server+Essentials#contact-form">Request a quote</a>
+              </div>
+            </article>
+            <article class="plan plan-featured">
+              <p class="plan-kicker">Fully managed</p>
+              <h3>Server Complete</h3>
+              <p class="plan-desc">We run the server for you, with unlimited remote support during business hours.</p>
+              <p class="plan-rate"><span class="plan-amt">$199</span> per server / month</p>
+              <ul class="ticks">
+                <li><strong>Everything in Server Essentials</strong></li>
+                <li>Unlimited remote support during normal business hours</li>
+                <li>Active Directory management</li>
+                <li>DNS and DHCP management</li>
+                <li>Server performance optimization</li>
+                <li>Priority support</li>
+              </ul>
+              <p class="plan-note">Remote labor for covered services is included. On-site labor billed at $75/hour.</p>
+              <div class="plan-foot">
+                <a class="btn btn-primary" href="/contact/?reason=quote&amp;plan=Server+Complete#contact-form">Request a quote</a>
+              </div>
+            </article>
+          </div>
+          <p class="pricing-fine">Prices are per server, per month, for supported servers you own. Hardware, operating system and software licensing are not included. Server backups, new installations, migrations and other major projects, and fixing pre-existing problems are quoted separately. Your final quote follows a free IT assessment.</p>
+        </div>
       </div>
     </section>
 
@@ -112,6 +165,8 @@
         <div class="footer-brand">
           <img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="181" height="32">
           <p>Managed IT and cybersecurity for businesses in West Michigan.</p>
+          <!-- PHONE: replace [PHONE] and the tel: link with the real number before publishing. -->
+          <p class="footer-contact"><a href="tel:+1XXXXXXXXXX">[PHONE]</a><br><a href="mailto:support@havrontechnology.com">support@havrontechnology.com</a></p>
           <a class="btn btn-primary" href="/contact/#contact-form">Contact us</a>
         </div>
         <nav class="footer-col" aria-label="Services">
@@ -130,10 +185,12 @@
           <h2>Company</h2>
           <ul>
             <li><a href="/services/">All services</a></li>
+            <li><a href="/industries/">Industries</a></li>
             <li><a href="/pricing/">Plans &amp; pricing</a></li>
             <li><a href="/about/">About us</a></li>
             <li><a href="/faq/">FAQ</a></li>
             <li><a href="/contact/">Contact</a></li>
+            <li><a href="/privacy/">Privacy policy</a></li>
           </ul>
         </nav>
       </div>
