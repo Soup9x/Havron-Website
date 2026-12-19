@@ -14,7 +14,9 @@ Plain HTML and CSS: no build step, no framework. The only browser JavaScript is 
 | `public/services/index.html` | Services overview |
 | `public/services/<service>/index.html` | One page per service (managed-it, cybersecurity, backup-recovery, networks-firewalls, servers-infrastructure, microsoft-365-cloud) |
 | `public/pricing/index.html` | Plans and the pricing calculator |
+| `public/industries/index.html` | Industries we serve. Each tile has an `id` that the About page links to, and a marked spot for a photo |
 | `public/about/index.html`, `public/faq/index.html`, `public/contact/index.html` | About, FAQ and contact pages. |
+| `public/privacy/index.html` | Privacy policy (linked from the footer and under the contact form) |
 | `public/404.html` | Not-found page |
 | `public/assets/css/site.css` | All styles. Brand colors and fonts are CSS variables at the top |
 | `public/assets/img/` | Logos (SVG), honeycomb pattern tile, social share image |
@@ -37,7 +39,10 @@ Every push to `main` redeploys the site.
 ## Editing
 
 - Each page is its own `index.html` under `public/`. The header, footer and `<head>` are copied into every page (there is no build step), so a change to the menu or footer must be made in every page.
-- Prices live only in `public/pricing/index.html` (`data-rate` / `data-addon`).
+- Per-computer prices live only in `public/pricing/index.html` (`data-rate` / `data-addon`).
+- Firewall and server plan prices are in two places each: the plan cards on `public/services/networks-firewalls/index.html` and `public/services/servers-infrastructure/index.html`, and the "Firewalls and servers" box on `public/pricing/index.html`. The FAQ also quotes the starting prices (in the page and in its JSON-LD).
+- The support email is in the footer of every page (`footer-contact`) and on the contact page. No phone number is listed yet; add it in the same two places.
+- The privacy policy's effective date is near the top of `public/privacy/index.html`. Update it whenever the policy text changes.
 - Bump the `?v=` on `site.css` in every page when the CSS changes.
 - To add a page, create e.g. `public/services/index.html` (served at `/services/`) and add it to `sitemap.xml`.
 - Brand values (colors, fonts) are at the top of `public/assets/css/site.css`. Full specs are in the Havron Brand Guide.

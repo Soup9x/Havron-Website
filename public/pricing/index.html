@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/oxanium-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-09d">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2026-12-19a">
   <script src="/assets/js/pricing.js?v=2026-12-09b" defer></script>
 </head>
 <body>
@@ -31,6 +31,7 @@
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="/services/">Services</a></li>
+          <li><a href="/industries/">Industries</a></li>
           <li><a href="/pricing/" aria-current="page">Pricing</a></li>
           <li><a href="/about/">About</a></li>
           <li><a href="/faq/">FAQ</a></li>
@@ -59,7 +60,7 @@
           <div class="section-head">
             <span class="eyebrow">Plans &amp; pricing</span>
             <h2 id="pricing-title">Simple pricing, per computer.</h2>
-            <p>Pick the level of care you want. Every plan is a flat monthly rate for each computer we look after.</p>
+            <p>Pick the level of care you want. Every plan is a flat monthly rate for each desktop or laptop we look after.</p>
           </div>
           <div class="calc" data-calc hidden>
             <div class="calc-row">
@@ -158,15 +159,30 @@
           </article>
         </div>
 
-        <p class="pricing-fine">Prices are per computer, per month. Backups can be added to Managed Essentials or Managed Complete for $15 per computer per month; data restoration labor is billed separately. Estimates are for planning only. Your final quote follows a free IT assessment.</p>
+        <p class="pricing-fine">Prices are per computer, per month, and cover desktops and laptops. Servers and firewalls are priced separately below. Backups can be added to Managed Essentials or Managed Complete for $15 per computer per month; data restoration labor is billed separately. Estimates are for planning only. Your final quote follows a free IT assessment.</p>
+        <p class="pricing-fine" id="onboarding"><strong>Getting set up.</strong> Monthly pricing covers ongoing service. One-time onboarding, installation, migration, and fixing problems that were there before we started are quoted separately, up front, after your free assessment.</p>
 
         <div class="extras">
+          <div class="extras-list" id="firewalls-servers">
+            <h3>Firewalls and servers</h3>
+            <p>Flat monthly management for the equipment behind your computers. Hardware, software licensing and security subscriptions are not included.</p>
+            <ul class="rate-list">
+              <li><span>Firewall Essentials<br>Monitoring, updates and backups</span><strong>$50 / firewall</strong></li>
+              <li><span>Firewall Complete<br>Adds unlimited remote support</span><strong>$125 / firewall</strong></li>
+              <li><span>Server Essentials<br>Monitoring, patching and protection</span><strong>$99 / server</strong></li>
+              <li><span>Server Complete<br>Adds unlimited remote support</span><strong>$199 / server</strong></li>
+            </ul>
+            <div class="btn-row">
+              <a class="btn btn-outline" href="/services/networks-firewalls/#firewall-plans">Firewall plan details</a>
+              <a class="btn btn-outline" href="/services/servers-infrastructure/#server-plans">Server plan details</a>
+            </div>
+          </div>
           <div class="extras-list">
             <h3>Other services</h3>
             <p>Billed at our standard $75/hour rate, or quoted up front for larger projects.</p>
             <ul class="hexlist">
               <li>Network design and installation</li>
-              <li>Firewall management and configuration</li>
+              <li>Firewall installation and configuration</li>
               <li>Business Wi-Fi</li>
               <li>Network and fiber-optic cabling</li>
               <li>Security camera systems</li>
@@ -206,6 +222,7 @@
         <div class="footer-brand">
           <img src="/assets/img/havron-logo-white.svg" alt="Havron Technology" width="181" height="32">
           <p>Managed IT and cybersecurity for businesses in West Michigan.</p>
+          <p class="footer-contact"><a href="mailto:support@havrontechnology.com">support@havrontechnology.com</a></p>
           <a class="btn btn-primary" href="/contact/#contact-form">Contact us</a>
         </div>
         <nav class="footer-col" aria-label="Services">
@@ -224,10 +241,12 @@
           <h2>Company</h2>
           <ul>
             <li><a href="/services/">All services</a></li>
+            <li><a href="/industries/">Industries</a></li>
             <li><a href="/pricing/">Plans &amp; pricing</a></li>
             <li><a href="/about/">About us</a></li>
             <li><a href="/faq/">FAQ</a></li>
             <li><a href="/contact/">Contact</a></li>
+            <li><a href="/privacy/">Privacy policy</a></li>
           </ul>
         </nav>
       </div>
