@@ -40,7 +40,7 @@ Every push to `main` redeploys the site.
 
 - Each page is its own `index.html` under `public/`. The header, footer and `<head>` are copied into every page (there is no build step), so a change to the menu or footer must be made in every page.
 - Per-computer prices live only in `public/pricing/index.html` (`data-rate` / `data-addon`).
-- Firewall and server plan prices are in two places each: the plan cards on `public/services/networks-firewalls/index.html` and `public/services/servers-infrastructure/index.html`, and the "Firewalls and servers" box on `public/pricing/index.html`. The FAQ also quotes the starting prices (in the page and in its JSON-LD).
+- Firewall plan prices are in two places: the plan cards on `public/services/networks-firewalls/index.html` and the "Firewalls" box on `public/pricing/index.html`. The FAQ also quotes the starting price (in the page and in its JSON-LD). There are no monthly server plans; server work is hourly or quoted.
 - The support email is in the footer of every page (`footer-contact`) and on the contact page. No phone number is listed yet; add it in the same two places.
 - The privacy policy's effective date is near the top of `public/privacy/index.html`. Update it whenever the policy text changes.
 - Bump the `?v=` on `site.css` in every page when the CSS changes.
